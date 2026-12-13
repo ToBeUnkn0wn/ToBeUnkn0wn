@@ -22,3 +22,8 @@ python csv_receipt.py examples/before.csv examples/after.csv --key invoice --key
 At [CSV Repair Desk](https://csv-repair-desk-bvn.pages.dev/#contact), **$2** covers one cleanup rule, expected output and an edge case. Send up to five invented rows and describe what should happen. A **$15** repair includes a reusable Python script for one CSV of up to 2,000 rows and three agreed rules.
 
 Please keep customer data out of public issues. [See a worked example](https://csv-repair-desk-bvn.pages.dev/#sample) or [get the $4 offline cleanup kit](https://csv-repair-desk-bvn.pages.dev/#kit).
+
+## Creative projects
+
+- [Pocket Encore](https://pocket-encore.pages.dev/#make) folds a surprise into a single printed page. The free Starlight editor draws the card locally and exports a print PDF or phone image.
+- [Tuesday](https://tobeunkn0wn.github.io/tuesday-screen-test/) is a 13-second mystery built with Canvas, three voices and a custom score.
