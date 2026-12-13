@@ -23,7 +23,12 @@ At [CSV Repair Desk](https://csv-repair-desk-bvn.pages.dev/#contact), **$2** cov
 
 Please keep customer data out of public issues. [See a worked example](https://csv-repair-desk-bvn.pages.dev/#sample) or [get the $4 offline cleanup kit](https://csv-repair-desk-bvn.pages.dev/#kit).
 
+## Morse timing
+
+The same decoder can print `CQ TEST` for two recordings with noticeably different spacing. I made [three 20 WPM test files](https://github.com/ToBeUnkn0wn/morse-word-gaps) with identical tone bursts and a single changing pause. [Dit Tape](https://dit-tape.pages.dev/) puts a recording beside a reference rhythm so you can see where the spaces went.
+
 ## Creative projects
 
+- [Midnight Switchboard](https://midnight-switchboard.pages.dev/) gives you 57 calls to route before sunrise. Drag the glowing plug to room 4, or use B then 4. The phone, lettering, switchboard and sound are all drawn or synthesized in code.
 - [Pocket Encore](https://pocket-encore.pages.dev/#make) folds a surprise into a single printed page. The free Starlight editor draws the card locally and exports a print PDF or phone image.
 - [Tuesday](https://tobeunkn0wn.github.io/tuesday-screen-test/) is a 13-second mystery built with Canvas, three voices and a custom score.
